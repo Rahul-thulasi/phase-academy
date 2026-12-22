@@ -58,8 +58,8 @@ window.PHASE_DATA = {
         'Live concept demonstrations to deepen understanding',
         'Regular board revision & previous question workouts'
       ],
-      facultyLabel: 'Faculty',
-      faculty: 'Gokulthulasi (MSc. Physics)'
+      facultyLabel: 'Programme Track',
+      faculty: 'Plus One & Plus Two Batches'
     },
     {
       name: 'Chemistry',
@@ -74,8 +74,8 @@ window.PHASE_DATA = {
         'Individual support for challenging chapters and topics',
         'Regular chapter-wise assessments and revision'
       ],
-      facultyLabel: 'Faculty',
-      faculty: 'Ameer (MSc. Chemistry)'
+      facultyLabel: 'Programme Track',
+      faculty: 'Plus One & Plus Two Batches'
     },
     {
       name: 'Biology',
@@ -90,8 +90,8 @@ window.PHASE_DATA = {
         'Structured explanation of biological concepts and diagrams',
         'Optional alignment for students preparing for NEET'
       ],
-      facultyLabel: 'Faculty',
-      faculty: 'Ashna & Arathy'
+      facultyLabel: 'Programme Track',
+      faculty: 'Plus One & Plus Two Batches'
     },
     {
       name: 'English',
@@ -106,8 +106,8 @@ window.PHASE_DATA = {
         'Personalised guidance for students needing extra support',
         'Regular practice for consistent examination performance'
       ],
-      facultyLabel: 'Faculty',
-      faculty: 'Ashik & Noufa'
+      facultyLabel: 'Programme Track',
+      faculty: 'Plus One & Plus Two Batches'
     },
     {
       name: 'Mathematics',
@@ -154,7 +154,7 @@ window.PHASE_DATA = {
         'Model exam practice and previous question paper discussions',
         'Career guidance & motivation sessions for aspirants'
       ],
-      facultyLabel: 'Batch Options',
+      facultyLabel: 'Programme Track',
       faculty: 'Regular · Sunday Entrance · Crash Batch'
     }
   ],
