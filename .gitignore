@@ -1,0 +1,9 @@
+# Exclude raw unorganised backup uploads in the project root.
+# The optimised, organised website media is tracked inside assets/.
+/*.jpg
+/*.jpeg
+/*.png
+/*.mp4
+/*.txt
+.DS_Store
+Thumbs.db
